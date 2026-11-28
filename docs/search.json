@@ -33,9 +33,9 @@
   {
     "objectID": "resume.html",
     "href": "resume.html",
-    "title": "Isaac Newtons’s CV",
+    "title": "Emeka Olisa’s CV",
     "section": "",
-    "text": "Physicist, Mathematician, Cambridge professor.\n\nisaac@applesdofall.org | My wikipedia page\n\n\n\nStanding on the shoulders of giants\n\n\nLaws of motion, gravitation, minting coins, disliking Robert Hooke\n\n\n\nCooling, power series, optics, alchemy, planetary motions, apples.\n\n\n\n\n1654-1660 The King’s School, Grantham.\nJune 1661 - now Trinity College, Cambridge\n\nSizar\n\n1667 - death Trinity College, Cambridge\n\nFellow\n\n\n\n\n2012 President, Royal Society, London, UK\nAssociate, French Academy of Science, Paris, France\n\n\n\n\n\n\n1669 Newton Sir I, De analysi per æquationes numero terminorum infinitas.\n1669 Lectiones opticæ.\netc. etc. etc.\n\n\n\n2012 Infinitesimal calculus for solutions to physics problems, SMBC patent 001\n\n\n\n\n1600 Royal Mint, London\n\nWarden\nMinted coins\n\n1600 Lucasian professor of Mathematics, Cambridge University"
+    "text": "Email: oli22010@byui.edu"
   },
   {
     "objectID": "resume.html#currently",
@@ -47,9 +47,9 @@
   {
     "objectID": "resume.html#education",
     "href": "resume.html#education",
-    "title": "Isaac Newtons’s CV",
-    "section": "",
-    "text": "1654-1660 The King’s School, Grantham.\nJune 1661 - now Trinity College, Cambridge\n\nSizar\n\n1667 - death Trinity College, Cambridge\n\nFellow"
+    "title": "Emeka Olisa’s CV",
+    "section": "Education",
+    "text": "Education\nBachelor of Science in Data Science\nBrigham Young University–Idaho\nExpected graduation: Winter 2027"
   },
   {
     "objectID": "resume.html#awards",
@@ -363,5 +363,26 @@
       "Story Telling",
       "Project 3"
     ]
+  },
+  {
+    "objectID": "resume.html#education-1",
+    "href": "resume.html#education-1",
+    "title": "Emeka Olisa’s CV",
+    "section": "Education",
+    "text": "Education\nBachelor of Science in Data Science\nBrigham Young University–Idaho\nExpected graduation: Winter 2027"
+  },
+  {
+    "objectID": "resume.html#skills",
+    "href": "resume.html#skills",
+    "title": "Emeka Olisa’s CV",
+    "section": "Skills",
+    "text": "Skills\n\nR: Analyze data and summarize patterns in results.\nSQL: Query, filter, and aggregate data from relational tables.\nTableau: Create charts to compare results and communicate trends."
+  },
+  {
+    "objectID": "resume.html#projects",
+    "href": "resume.html#projects",
+    "title": "Emeka Olisa’s CV",
+    "section": "Projects",
+    "text": "Projects\n\nEnglish Premier League Match Prediction | In Progress\nBuilding a predictive model to forecast English Premier League match outcomes using historical soccer betting results and match outcomes.\n&lt;!– ### Footer"
   }
 ]
