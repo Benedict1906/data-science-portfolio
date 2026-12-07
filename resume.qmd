@@ -5,8 +5,9 @@ title: Emeka Olisa's CV
 **Email:** [oli22010@byui.edu](mailto:oli22010@byui.edu)
 
 
-# Emeka Olisa
-Data Science Student at Brigham Young University Idaho.
+## Professional Summary
+
+Junior Analyst: Data Modelling and BSc Data Science candidate with hands on experience in data collection, cleansing, analysis, data quality, dashboard development and business insight generation within Global Markets Data Management. Skilled in SQL, R, Tableau with additional exposure to machine learning, data engineering, cloud platforms and software development. 
 
 
 ## Education
@@ -14,25 +15,6 @@ Data Science Student at Brigham Young University Idaho.
 **Bachelor of Science in Data Science**  
 Brigham Young University–Idaho  
 Expected graduation: Winter 2027
-
-
----
-layout: cv
-title: Emeka Olisa's CV
----
-# Emeka Olisa
-Data Science Student at Brigham Young University Idaho.
-
-
-
-
-
-## Education
-
-**Bachelor of Science in Data Science**  
-Brigham Young University–Idaho  
-Expected graduation: Winter 2027
-
 
 
 ## Skills
@@ -40,6 +22,25 @@ Expected graduation: Winter 2027
 - **R:** Analyze data and summarize patterns in results.
 - **SQL:** Query, filter, and aggregate data from relational tables.
 - **Tableau:** Create charts to compare results and communicate trends.
+- **AWS QuickSight** Turn raw data into interactive dashboards and visual reports.
+
+## Internship and Experience                     Aug 2026 – Present
+
+Junior Analyst: Data Modelling	           
+Absa Bank Limited, Global Markets Data Management | Sandton, South Africa
+
+-	Collaborate with business and technical stakeholders to resolve data related problems and support Global Markets data requirements.
+
+-	Collect, clean and analyse data to improve usability, accuracy and decision support.
+
+-	Develop data virtualisation dashboards and analytical reports for business stakeholders.
+
+-	Perform data quality checks and support the maintenance of accurate, reliable datasets.
+
+- Identify trends and translate data into practical business insights.
+
+-	Support data driven decision making through analysis, reporting and stakeholder engagement.
+
 
 ## Projects
 
@@ -51,7 +52,4 @@ outcomes using historical soccer betting results and match outcomes.
 
 
 
-
-
-<!-- ### Footer
 

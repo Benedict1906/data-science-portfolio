@@ -376,13 +376,27 @@
     "href": "resume.html#skills",
     "title": "Emeka Olisa’s CV",
     "section": "Skills",
-    "text": "Skills\n\nR: Analyze data and summarize patterns in results.\nSQL: Query, filter, and aggregate data from relational tables.\nTableau: Create charts to compare results and communicate trends."
+    "text": "Skills\n\nR: Analyze data and summarize patterns in results.\nSQL: Query, filter, and aggregate data from relational tables.\nTableau: Create charts to compare results and communicate trends.\nAWS QuickSight Turn raw data into interactive dashboards and visual reports."
   },
   {
     "objectID": "resume.html#projects",
     "href": "resume.html#projects",
     "title": "Emeka Olisa’s CV",
     "section": "Projects",
-    "text": "Projects\n\nEnglish Premier League Match Prediction | In Progress\nBuilding a predictive model to forecast English Premier League match outcomes using historical soccer betting results and match outcomes.\n&lt;!– ### Footer"
+    "text": "Projects\n\nEnglish Premier League Match Prediction | In Progress\nBuilding a predictive model to forecast English Premier League match outcomes using historical soccer betting results and match outcomes."
+  },
+  {
+    "objectID": "resume.html#professional-summary",
+    "href": "resume.html#professional-summary",
+    "title": "Emeka Olisa’s CV",
+    "section": "Professional Summary",
+    "text": "Professional Summary\nJunior Analyst: Data Modelling and BSc Data Science candidate with hands on experience in data collection, cleansing, analysis, data quality, dashboard development and business insight generation within Global Markets Data Management. Skilled in SQL, R, Tableau with additional exposure to machine learning, data engineering, cloud platforms and software development."
+  },
+  {
+    "objectID": "resume.html#internship-and-experience-aug-2026-present",
+    "href": "resume.html#internship-and-experience-aug-2026-present",
+    "title": "Emeka Olisa’s CV",
+    "section": "Internship and Experience Aug 2026 – Present",
+    "text": "Internship and Experience Aug 2026 – Present\nJunior Analyst: Data Modelling\nAbsa Bank Limited, Global Markets Data Management | Sandton, South Africa\n\nCollaborate with business and technical stakeholders to resolve data related problems and support Global Markets data requirements.\nCollect, clean and analyse data to improve usability, accuracy and decision support.\nDevelop data virtualisation dashboards and analytical reports for business stakeholders.\nPerform data quality checks and support the maintenance of accurate, reliable datasets.\nIdentify trends and translate data into practical business insights.\nSupport data driven decision making through analysis, reporting and stakeholder engagement."
   }
 ]
