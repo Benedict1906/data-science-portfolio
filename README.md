@@ -1,9 +1,12 @@
-# BYUI DS Portfolio Template
-## Building a Quarto Portfolo
+# Benedict Olisa | Data Science Portfolio
 
-A template for a portfolio developed with Quarto and hosted on GitHub.
+I’m Benedict Olisa. I’m interested in using data to answer questions about football, especially how well we can predict a match before kickoff.
 
-This is all configured so you only need to edit the source files in Quarto (.qmd). The website is generated and hosted automatically by GitHub.
+## Featured project: Matchday Lab
+
+Matchday Lab is my English Premier League prediction project. The question behind it is simple: how accurately can we predict a match result before the teams take the field?
+
+Project repository: https://github.com/Benedict1906/matchday-lab
 
 ## Using this template
 
